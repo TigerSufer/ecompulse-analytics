@@ -1,0 +1,33 @@
+{
+  "project": "EcomPulse",
+  "database": "data/sample/ecompulse_demo.db",
+  "snapshot": {
+    "start_date": "2026-01-01",
+    "end_date": "2026-03-01",
+    "impressions": 75000,
+    "clicks": 6893,
+    "paid_orders": 594,
+    "net_gmv": 184162.72,
+    "ctr": 0.091907,
+    "click_cvr": 0.086174,
+    "revenue_per_exposed_user": 2.73
+  },
+  "row_counts": {
+    "raw_users": 9000,
+    "raw_items": 600,
+    "raw_contents": 1200,
+    "raw_impressions": 75000,
+    "raw_event_log": 130978,
+    "raw_orders": 594
+  },
+  "quality_checks_passed": 8,
+  "quality_checks_total": 8,
+  "report": "reports/business_analysis_report.md",
+  "dashboard": "dashboard/static_dashboard.html",
+  "figures": {
+    "daily_gmv": "reports/figures/01_daily_gmv.png",
+    "conversion": "reports/figures/02_conversion_trend.png",
+    "funnel": "reports/figures/03_funnel.png",
+    "category": "reports/figures/04_category_gmv.png"
+  }
+}

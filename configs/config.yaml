@@ -1,0 +1,26 @@
+project:
+  name: EcomPulse
+  scenario: short_video_local_life_ecommerce
+  seed: 20260711
+
+data:
+  start_date: "2026-01-01"
+  days: 60
+  users: 9000
+  items: 600
+  contents: 1200
+  impressions: 75000
+  demo_database: "data/sample/ecompulse_demo.db"
+experiment:
+  id: rec_rank_v2
+  start_day: 31
+  treatment_share: 0.5
+  expected_ctr_lift: 0.25
+  expected_cvr_lift: 0.25
+anomaly:
+  bug_day: 44
+  bug_device: Android
+  bug_channel: recommendation_feed
+  click_loss: 0.70
+reporting:
+  output_dir: reports

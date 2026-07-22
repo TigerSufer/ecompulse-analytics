@@ -1,0 +1,9 @@
+﻿check_name,observed_value,expected,status
+impression_id uniqueness,0,0 duplicates,PASS
+user foreign key coverage,0,0 orphan rows,PASS
+item foreign key coverage,0,0 orphan rows,PASS
+funnel monotonicity,0,0 invalid paths,PASS
+non-negative GMV,0,0 invalid amounts,PASS
+watch ratio range,0,0 out-of-range rows,PASS
+experiment assignment consistency,0,0 users with multiple variants,PASS
+critical null rate,0,0 critical nulls,PASS
