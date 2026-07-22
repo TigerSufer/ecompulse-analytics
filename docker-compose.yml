@@ -1,0 +1,6 @@
+services:
+  dashboard:
+    build: .
+    ports: ["8501:8501"]
+    environment: ["ECOMPULSE_DB=data/sample/ecompulse_demo.db"]
+    volumes: [".:/app"]

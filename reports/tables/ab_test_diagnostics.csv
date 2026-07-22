@@ -1,0 +1,6 @@
+﻿diagnostic,value,interpretation
+control_users,4027.0,observed
+treatment_users,3987.0,observed
+SRM_chi_square,0.19965061142999752,smaller is better
+SRM_p_value,0.655003010308647,pass when >= 0.05
+required_impressions_per_group_for_8pct_relative_CTR_MDE,26282.0,"80% power, alpha=0.05"
